@@ -12,7 +12,7 @@
 # Naziv projekta
 
 ##### Tim: <TG11.3>
-##### 11.3
+##### Ime Tima
 
 ##### Nastavnik: Vlado Sruk
 
