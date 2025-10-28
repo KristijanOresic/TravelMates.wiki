@@ -116,7 +116,21 @@ Svaki obrazac je potrebno razraditi prema donjem predlošku. Ukoliko u nekom kor
 > 2. Sustav u bazi podataka odznačava odabranu menzu kao omiljenu.
 > 3. Baza nije dostupna -> Sustav prikazuje poruku o grešci.
 
-<img width="468" height="50" alt="image" src="https://github.com/user-attachments/assets/a5aee036-f3ea-41ef-8419-3beb2dc5cd08" />
+
+### UC3.2 - Dohvat lokacije
+* Glavni sudionik: sustav
+* Cilj: Dohvaćanje trenutne lokacije korisnika.
+* Sudionici: Google Maps API
+* Preduvjet: Korisnik je omogućio pristup lokaciji.
+
+> 1. Sustav šalje zahtjev za lokaciju. (_F-002_)
+> 2. Korisnik dopušta pristup.
+> 3. Sustav dohvaća lokaciju i prosljeđuje je Google Maps API-ju.
+> 4. Prikazuje se karta sa kulturnim znamenitostima.
+
+• Opis mogućih odstupanja:
+> 1. Korisnik odbije pristup -> Koristi se zadana lokacija.
+> 2. API ne odgovara -> Poruka o grešci.
 
 
 
