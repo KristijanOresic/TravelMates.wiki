@@ -1,14 +1,18 @@
 | Rev. | Opis promjene/dodatka | Autori  | Datum      |
 | ---- |:--------------------- |:------- |:---------- |
-|  0.1 | Napravljen predložak  |Ime člana| 30.10.2023 |
-|  0.2 |                       |         |            |
-|      |                       |         |            |
+|  0.1 | Napravljen predložak  |Kristijan Orešić| 8.10.2025 |
+|  0.2 | Napravljen detaljan opis projektnog zadatka| Kristijan Orešić, Franko Pavlić |8.10.2025. |
+|  0.3 | Postavljeni funkcionalni i nefunkcionalni zahtjevi| Kristijan Orešić, Franko Pavlić |17.10.2025.|
+|  0.4 | Ažuriranje i poboljšanje funkcijskih zahtjeva | Franko Pavlić | 27.10.2025. |
+|  0.5 | Napravljeni dijagrami obrazaca uporabe | Nola Bonačić-Dorić, Vita Pavlović | 28.10.2025.|
+|  0.6 | Napravljen opis i odabir arhitekture sustava | Kristijan Orešić | 11.11.2025.|
+|  0.7 | Detaljno opisana organizacija aplikacije | Franko Pavlić | 14.11.2025. |
+|  0.7 | Ispunjene tablice baze podataka, napravljen dijagram baze podataka | Kristijan Orešić | 14.11.2025.|
+|  0.8 | Napravljen dijagram razreda za bazu podataka | Nik Čolić | 14.11.2025. |
+|  0.9 | Ažuriran Dijagram obrazaca uporabe za funkcionalnost administratora | Nola Bonačić-Dorić | 14.11.2025. |
+|  0.10 | Napravljen opis baze podataka | Kristijan Orešić | 15.11.2025. |
+|  0.11 | Dodani nedostajući dijagrami obrazaca uporabe | Nola Bonačić-Dorić | 15.11.2025. |
+|  0.12 | Dovršavanje dokumentacije za prvu predaju | Svi članovi | 15.11.2025. |
 
 
-* ovo treba biti vidljivo u samoj dinamici promjena repozitorija
 
-> Evidencija promjena sadrži popis promjena izvršenih tijekom cijelo životnog trajanja predmeta evidencije (dokumentacije, projekta i sl.). Osnova svrha je praćenja napretka svake promjene na temelju njezina preispitivanja, odobrenja (ili odbijanja), provedbe, kao i zaključenja. Štoviše, dobar dnevnik promjena sadrži i datum promjene i njegov utjecaj na projekt u smislu rizika, vremena i troškova. Sve te promjene prenose se dionicima.  Štoviše, odbačene promjene također su uključene u povijest promjena.
->
-> Zašto? Olakšano praćenje ključnim dionicima. 
->
-> 
