@@ -89,10 +89,7 @@ U tablici aktivnosti nalazi se procijenjen broj sati koji su članovi projektnog
 
 # Dijagram pregleda promjena 
 
-Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kraju
-projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. Dijagrami
-za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Repository, pritiskom
-na stavku Contributors.
+<img width="765" height="857" alt="wiki" src="https://github.com/user-attachments/assets/f33d4a1b-1f00-4d0f-ba0b-292dd8c141e7" />
 
 # Kjučni izazovi i rješenja
 
