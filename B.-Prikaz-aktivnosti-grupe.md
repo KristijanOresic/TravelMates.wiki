@@ -89,12 +89,12 @@ U tablici aktivnosti nalazi se procijenjen broj sati koji su članovi projektnog
 
 # Dijagram pregleda promjena 
 
+Standardni GitHubov grafikon doprinosa (Contributors) na ovom repozitoriju može djelovati nepotpuno jer prikazuje statistiku isključivo za main granu. Kako smo koristili Feature Branch Workflow (svaki član tima radio je u vlastitoj grani radi sigurnosti koda), većina rada svih članova vidljiva je kroz Merge operacije, a ne kroz izravne commitove u main. Za stvarni uvid u aktivnost, potrebno je pogledati povijest svih grana.
+
 <img width="765" height="857" alt="wiki" src="https://github.com/user-attachments/assets/f33d4a1b-1f00-4d0f-ba0b-292dd8c141e7" />
 
 # Kjučni izazovi i rješenja
 
-* Zaključno
-* Opis izazova: Glavni izazovi tijekom projekta (npr. kašnjenje u razvoju, tehnički problemi).
-* Rješenja: Način na koji su izazovi riješeni, kao i naučene lekcije koje su doprinijele napretku tima.
+Opisano u 9. poglavlju WIKI-a.
 
 
